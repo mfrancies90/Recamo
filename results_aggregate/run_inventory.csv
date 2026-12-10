@@ -1,0 +1,9 @@
+dataset_tag,protocol,seed
+NF-CSE-CIC-IDS2018-v3_frac0.1,temporal,42
+NF-CSE-CIC-IDS2018-v3_sub10,stratified,42
+NF-UNSW-NB15-v3,stratified,42
+NF-UNSW-NB15-v3,stratified,43
+NF-UNSW-NB15-v3,stratified,44
+NF-UNSW-NB15-v3,temporal,42
+NF-UNSW-NB15-v3,temporal,43
+NF-UNSW-NB15-v3,temporal,44
